@@ -1,29 +1,29 @@
 # 🎬 CineTrack
 
-Application **React Native** (Expo) de découverte et suivi de films avec **IA embarquée**.
+A React Native (Expo) application for discovering and tracking movies, powered by an embedded AI recommendation system.
 
-## 📖 Documentation
+## Documentation
 
-La documentation interactive avec les maquettes est disponible sur **GitHub Pages** :
+Interactive documentation with UI mockups is available on GitHub Pages:
 
-### 👉 [**Consulter les maquettes et le roadmap**](https://othila-academy.github.io/expo-start-project-cinetrack/)
+### [View mockups and roadmap](https://othila-academy.github.io/expo-start-project-cinetrack/)
 
-## ✨ Fonctionnalités principales
+## Main Features
 
-- **Accueil** — Découvrez les films populaires
-- **Recherche** — Trouvez rapidement un film
-- **Favoris** — Gérez votre liste personnalisée
-- **Détails** — Consultez synopsis, notes et informations
-- **CineBot** — Obtenez des recommandations personnalisées par IA
+- Home — Discover trending and popular movies  
+- Search — Quickly find any movie  
+- Favorites — Manage your personalized watchlist  
+- Details — View synopsis, ratings, and key information  
+- CineBot — Get personalized AI-powered recommendations  
 
-## 🚀 Stack technologique
+## Tech Stack
 
-- **React Native 0.81.5** + **Expo 54**
-- **Expo Router** pour la navigation
-- **Context API** + **AsyncStorage** pour l'état
-- **API IA** pour les recommandations
+- React Native 0.81.5 + Expo 54  
+- Expo Router for navigation  
+- Context API + AsyncStorage for state management and persistence  
+- AI API for smart recommendations  
 
-## 🛠️ Développement
+## Development
 
 ### Installation
 
@@ -31,44 +31,46 @@ La documentation interactive avec les maquettes est disponible sur **GitHub Page
 npm install
 ```
 
-### Lancer l'app
+### Run the app
 
 ```bash
 npm start
 ```
 
 Options :
-- `npm run android` — Sur Android
-- `npm run ios` — Sur iOS  
-- `npm run web` — Sur navigateur
+- `npm run android` — Run on Android
+- `npm run ios` — Run on iOS  
+- `npm run web` — Run in the browser
 
-## 📅 Roadmap
+## Roadmap
 
-Le développement suit un calendrier **3 jours** :
+Development follows a structured 3-day schedule:
 
-- **Jour 1** — Accueil, détails, favoris de base
-- **Jour 2** — Recherche, persistance, UX raffinée
-- **Jour 3** — CineBot, API IA, streaming
+- **Day 1** — Home screen, movie details, basic favorites
+
+- **Day 2** — Search feature, persistence, refined UX
+
+- **Day 3** — CineBot, AI API integration, streaming
 
 Voir la [**documentation complète**](./docs/README.md) pour plus de détails.
 
-## 📂 Structure du projet
+## Project Structure
 
 ```
 cinetrack/
-├── App.js              # Composant principal
-├── app.json            # Configuration Expo
-├── index.js            # Point d'entrée
+├── App.js              # Main component
+├── app.json            # Expo configuration
+├── index.js            # Entry point
 ├── docs/
-│   ├── index.html      # Maquettes interactives GitHub Pages
+│   ├── index.html      # Interactive GitHub Pages mockups
 │   └── README.md       # Documentation
-└── assets/             # Images et ressources
+└── assets/             # Images and resources
 ```
 
-## 📝 License
+## License
 
-Projet étudiant — L3 React Native, Université
+Student project — L3 React Native, University
 
 ---
 
-**💡 Conseil** — Consultez d'abord les [**maquettes interactives**](https://othila-academy.github.io/expo-start-project-cinetrack/) pour comprendre l'architecture et l'UX.
+**Tip** — Start by exploring the [**interactive mockups**](https://othila-academy.github.io/expo-start-project-cinetrack/) to better understand the architecture and UX.
